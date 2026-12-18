@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #d4af37;
+  --color-gold-light: #f3dc8a;
+  --color-gold-deep: #8a6a14;
+  --color-panel: #121212;
+  --color-ink: #080808;
+  --font-display: "Cormorant Garamond", serif;
+  --font-body: "Jost", sans-serif;
+
+  --animate-marquee: marquee 34s linear infinite;
+  --animate-ring: ring 2.4s ease-out infinite;
+  --animate-fade: fade 0.7s ease both;
+  @keyframes marquee { to { transform: translateX(-50%); } }
+  @keyframes ring { to { transform: scale(1.55); opacity: 0; } }
+  @keyframes fade { from { opacity: 0; transform: translateY(10px); } }
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-black font-body font-light leading-relaxed text-[#e9e4d4]; }
+  h1, h2, h3, h4 { @apply font-display font-semibold leading-tight; }
+  section { scroll-margin-top: 70px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+}
+
+/* Small set of reusable brand pieces, all built from Tailwind utilities */
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-5 sm:px-6; }
+  .sec { @apply py-16 sm:py-24; }
+  .gold-text {
+    background: linear-gradient(110deg, #f6e08f, #d4af37 45%, #9c7a1c);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .section-title { @apply text-[clamp(2rem,4vw,3rem)]; }
+  .divider { @apply my-4 h-0.5 w-[70px]; background: linear-gradient(90deg, #d4af37, transparent); }
+  .btn-gold {
+    @apply inline-block px-8 py-3 text-center font-medium tracking-wide text-[#111] transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(212,175,55,.3)];
+    background: linear-gradient(110deg, #f3dc8a, #d4af37 55%, #a8841f);
+  }
+  .btn-outline { @apply inline-block border border-gold px-8 py-3 text-center text-gold transition duration-300 hover:bg-gold hover:text-[#111]; }
+  .panel { @apply border border-gold/25 bg-panel p-5; }
+  .card { @apply border border-gold/20 bg-panel transition duration-300 hover:-translate-y-1.5 hover:border-gold; }
+  .karat { @apply border border-gold px-2 py-0.5 text-xs text-gold; }
+  .field { @apply w-full border border-gold/30 bg-[#0d0d0d] px-4 py-3 text-[#e9e4d4] placeholder:text-[#8d8672] focus:border-gold focus:outline-2 focus:outline-gold; }
+  .btn-sm { @apply border border-gold px-3 py-1 text-sm text-gold transition hover:bg-gold hover:text-[#111]; }
+  .btn-sm-red { @apply border border-[#a14a4a] px-3 py-1 text-sm text-[#e07a7a] transition hover:bg-[#a14a4a] hover:text-white; }
+}

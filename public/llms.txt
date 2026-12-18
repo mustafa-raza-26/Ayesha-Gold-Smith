@@ -1,0 +1,14 @@
+# Ayesha Gold Smith
+
+> Ayesha Gold Smith is a gold jewellery shop that sells pure 21K gold: bridal sets, bangles, rings, earrings and chains. The website lists products by category, shows the shop's gold rate for today, and gives the shop's address, phone, opening hours and a message form. Individual pieces are not priced online; customers ask in the shop or on WhatsApp.
+
+Shop motto: We don't sell gold. We give you trust.
+
+## Pages
+- [Home](https://www.ayeshagoldsmith.com/): About the shop, featured and best-selling pieces, customer reviews
+- [Products](https://www.ayeshagoldsmith.com/products): All 21K gold jewellery, filterable by category (for example /products/bangles)
+- [Gold rate today](https://www.ayeshagoldsmith.com/rates): 24K, 22K, 21K and 18K gold rate per gram, per 10 grams and per tola
+- [Contact](https://www.ayeshagoldsmith.com/contact): Address, phone, opening hours, map and a message form
+
+## Optional
+- [Sitemap](https://www.ayeshagoldsmith.com/sitemap.xml)

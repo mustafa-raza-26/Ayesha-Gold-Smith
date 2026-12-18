@@ -1,0 +1,20 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Replace with the admin's email. Only this account can change data.
+    function isAdmin() {
+      return request.auth != null && request.auth.token.email == 'admin@ayeshagoldsmith.com';
+    }
+    match /products/{id} { allow read: if true; allow write: if isAdmin(); }
+    match /reviews/{id}  { allow read: if true; allow write: if isAdmin(); }
+    match /categories/{id} { allow read: if true; allow write: if isAdmin(); }
+    match /settings/{id} { allow read: if true; allow write: if isAdmin(); }
+    match /messages/{id} {
+      allow create: if request.resource.data.keys().hasOnly(['name','phone','message','read','createdAt'])
+        && request.resource.data.name is string && request.resource.data.name.size() < 100
+        && request.resource.data.phone is string && request.resource.data.phone.size() < 30
+        && request.resource.data.message is string && request.resource.data.message.size() < 1000;
+      allow read, update, delete: if isAdmin();
+    }
+  }
+}
