@@ -13,7 +13,7 @@ export const config = {
   phone: '+92 301 3500120',
   whatsapp: '923013500120', // country code + number, no plus or spaces
   email: 'AGS025@gmail.com',
-  address: 'Shop #00, Main Market, Karachi, Pakistan',
+  address: 'Sarafa Bazar, Shahibazar, Hyderabad, Pakistan',
   hours: 'Saturday to Thursday, 2 pm to 9 pm',
   instagram: '', // replace with the client's real Instagram page
   mapSrc: 'https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3604.482934700992!2d68.3692772753881!3d25.38864027758814!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjXCsDIzJzE5LjEiTiA2OMKwMjInMTguNyJF!5e0!3m2!1sen!2s!4v1797615309060!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin',
