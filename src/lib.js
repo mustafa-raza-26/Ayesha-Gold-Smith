@@ -12,7 +12,7 @@ export const config = {
   siteUrl: 'https://www.ayeshagoldsmith.com',
   phone: '+92 301 3500120',
   whatsapp: '923013500120', // country code + number, no plus or spaces
-  email: 'AGS025@gmail.com',
+  email: 'ayeshagoldsmith17@gmail.com',
   address: 'Sarafa Bazar, Shahibazar, Hyderabad, Pakistan',
   hours: 'Saturday to Thursday, 2 pm to 9 pm',
   instagram: '', // replace with the client's real Instagram page
