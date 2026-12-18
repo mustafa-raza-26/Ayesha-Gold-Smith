@@ -54,7 +54,7 @@ export function Navbar() {
     <header className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${solid ? 'h-[60px] bg-black/95 shadow-[0_1px_0_rgba(212,175,55,.35)] backdrop-blur' : 'h-[76px] bg-transparent'}`}>
       <nav className="wrap flex h-full items-center justify-between" aria-label="Main">
         <Link to="/" onClick={close} className="flex items-center gap-2">
-          <img src="/navbar-icon.png" alt="Ayesha Gold Smith" class="h-12 w-12 object-contain" />
+          <img src="/navbar-icon.png" alt="Ayesha Gold Smith" className="h-12 w-12 object-contain" />
           <span className="gold-text font-display text-xl font-semibold sm:text-2xl">{config.name}</span>
         </Link>
 
@@ -73,12 +73,12 @@ export function Navbar() {
       </nav>
 
       <div id="mobile-menu" hidden={!open} className="absolute inset-x-0 top-full max-h-[calc(100vh-60px)] overflow-y-auto border-t border-gold/25 bg-black/95 pb-4 backdrop-blur lg:hidden">
-          <ul className="wrap flex flex-col">
-            {links.map(([to, label]) => <li key={label}><NavItem to={to} label={label} onClick={close} cls={mobileCls} /></li>)}
-            <li className="pt-4">
-              <InstagramLink className="inline-flex items-center gap-3 text-[#d8d2bf]"><span>Follow us on Instagram</span></InstagramLink>
-            </li>
-          </ul>
+        <ul className="wrap flex flex-col">
+          {links.map(([to, label]) => <li key={label}><NavItem to={to} label={label} onClick={close} cls={mobileCls} /></li>)}
+          <li className="pt-4">
+            <InstagramLink className="inline-flex items-center gap-3 text-[#d8d2bf]"><span>Follow us on Instagram</span></InstagramLink>
+          </li>
+        </ul>
       </div>
     </header>
   )
@@ -164,11 +164,11 @@ export function ProductGrid({ items, tag, level, loading = false, cols = 'sm:gri
     <div className={`grid gap-6 ${cols}`}>
       {loading
         ? Array.from({ length: 6 }, (_, n) => (
-            <div key={n} className="card" aria-hidden="true">
-              <div className="aspect-[4/3] animate-pulse bg-[#1a1a1a] motion-reduce:animate-none"></div>
-              <div className="h-[160px]"></div>
-            </div>
-          ))
+          <div key={n} className="card" aria-hidden="true">
+            <div className="aspect-[4/3] animate-pulse bg-[#1a1a1a] motion-reduce:animate-none"></div>
+            <div className="h-[160px]"></div>
+          </div>
+        ))
         : items.map((p) => <ProductCard key={p.id} item={p} tag={tag} level={level} />)}
     </div>
   )
