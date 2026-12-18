@@ -9,7 +9,7 @@ gsap.registerPlugin(ScrollTrigger)
 // Edit the shop details here. They are used on every page.
 export const config = {
   name: 'Ayesha Gold Smith',
-  siteUrl: 'https://www.ayeshagoldsmith.com',
+  siteUrl: 'https://ayeshagoldsmith.vercel.app',
   phone: '+92 301 3500120',
   whatsapp: '923013500120', // country code + number, no plus or spaces
   email: 'ayeshagoldsmith17@gmail.com',
