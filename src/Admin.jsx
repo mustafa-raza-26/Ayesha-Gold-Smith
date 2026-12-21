@@ -6,14 +6,14 @@ import { sampleProducts, sampleReviews, sampleCategories } from './data.js'
 import { slugify } from './lib.js'
 
 const auth = getAuth(app)
-const ADMIN_EMAIL = import.meta.env.VITE_ADMIN_EMAIL
+const ADMIN_EMAIL = "sabir@gmail.com";
 const newestFirst = (a, b) => (b.createdAt?.seconds || 0) - (a.createdAt?.seconds || 0)
 const readAll = async (col) => (await getDocs(collection(db, col))).docs.map((d) => ({ id: d.id, ...d.data() })).sort(newestFirst)
 const label = 'mb-1 block text-sm text-[#b9b29c]'
 
 async function uploadImage(file) {
-  const cloud = import.meta.env.VITE_CLOUDINARY_CLOUD
-  const preset = import.meta.env.VITE_CLOUDINARY_PRESET
+  const cloud = 'hwbc9nam';
+  const preset = 'userImage';
   if (!cloud || !preset) throw new Error('Image upload is not set up yet. Paste an image link instead.')
   const fd = new FormData()
   fd.append('file', file)
